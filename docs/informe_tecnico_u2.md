@@ -8,8 +8,11 @@
 ---
 
 **Programa:** Especialización en Inteligencia Artificial — Universidad Piloto de Colombia  
-**Asignatura / Unidad:** Big Data — Unidad 2: Preparación y Limpieza de Datos  
-**Autores:** Andrés Camilo Rojas Pinto y Camilo [Apellido]  
+**Módulo:** Big Data (CSE10C2)  
+**Actividad:** Unidad 2. Preparación y limpieza de datos  
+**Docente:** Sergio David Diaz Veru  
+**Grupo:** Equipo de trabajo Big Data 14  
+**Integrantes:** Daniel Felipe Rodríguez, Juan Camilo Vega, Andrés Camilo Rojas Pinto y Karen Linares  
 **Fecha:** [Mes y Año]  
 
 ---

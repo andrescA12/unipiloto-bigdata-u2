@@ -44,9 +44,10 @@ $RECYCLE.BIN/
 *.bak
 *.log
 
-# Configuración local de IDEs y editores
+# Configuración local de IDEs, editores y agente
 .vscode/
 .idea/
 *.swp
 *.swo
 *.code-workspace
+GEMINI.md
