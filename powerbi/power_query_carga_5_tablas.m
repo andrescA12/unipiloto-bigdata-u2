@@ -27,7 +27,7 @@ let
         {
             {"VentaKey", Int64.Type},
             {"Invoice", type text},
-            {"InvoiceDate", type datetime},
+            {"InvoiceDate", type datetimezone},
             {"FechaFactura", type date},
             {"Anio", Int64.Type},
             {"Mes", Int64.Type},
