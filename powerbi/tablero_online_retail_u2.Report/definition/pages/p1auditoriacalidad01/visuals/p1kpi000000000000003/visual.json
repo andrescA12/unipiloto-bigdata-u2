@@ -2,11 +2,11 @@
     "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
     "name":  "p1kpi000000000000003",
     "position":  {
-                     "x":  532,
-                     "y":  98,
+                     "x":  650,
+                     "y":  80,
                      "z":  1002,
-                     "height":  82,
-                     "width":  218,
+                     "height":  80,
+                     "width":  184,
                      "tabOrder":  1002
                  },
     "visual":  {
@@ -42,7 +42,7 @@
                                                                                                      "color":  {
                                                                                                                    "expr":  {
                                                                                                                                 "Literal":  {
-                                                                                                                                                "Value":  "\u0027#B91C1C\u0027"
+                                                                                                                                                "Value":  "\u0027#991B1B\u0027"
                                                                                                                                             }
                                                                                                                             }
                                                                                                                }
@@ -51,7 +51,7 @@
                                                                          "fontSize":  {
                                                                                           "expr":  {
                                                                                                        "Literal":  {
-                                                                                                                       "Value":  "20D"
+                                                                                                                       "Value":  "15.5D"
                                                                                                                    }
                                                                                                    }
                                                                                       },
@@ -93,7 +93,7 @@
                                                                                        "text":  {
                                                                                                     "expr":  {
                                                                                                                  "Literal":  {
-                                                                                                                                 "Value":  "\u0027DUPLICADOS ELIMINADOS\u0027"
+                                                                                                                                 "Value":  "\u0027Duplicados eliminados\u0027"
                                                                                                                              }
                                                                                                              }
                                                                                                 },
@@ -102,7 +102,7 @@
                                                                                                                        "color":  {
                                                                                                                                      "expr":  {
                                                                                                                                                   "Literal":  {
-                                                                                                                                                                  "Value":  "\u0027#64748B\u0027"
+                                                                                                                                                                  "Value":  "\u0027#6B7280\u0027"
                                                                                                                                                               }
                                                                                                                                               }
                                                                                                                                  }
@@ -111,7 +111,7 @@
                                                                                        "fontSize":  {
                                                                                                         "expr":  {
                                                                                                                      "Literal":  {
-                                                                                                                                     "Value":  "9D"
+                                                                                                                                     "Value":  "8.8D"
                                                                                                                                  }
                                                                                                                  }
                                                                                                     },

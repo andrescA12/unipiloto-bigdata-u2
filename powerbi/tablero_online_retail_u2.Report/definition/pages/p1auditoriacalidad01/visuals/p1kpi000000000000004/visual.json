@@ -2,11 +2,11 @@
     "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
     "name":  "p1kpi000000000000004",
     "position":  {
-                     "x":  782,
-                     "y":  98,
+                     "x":  860,
+                     "y":  80,
                      "z":  1003,
-                     "height":  82,
-                     "width":  218,
+                     "height":  80,
+                     "width":  185,
                      "tabOrder":  1003
                  },
     "visual":  {
@@ -23,11 +23,11 @@
                                                                                                                                                               "Entity":  "_Medidas"
                                                                                                                                                           }
                                                                                                                                         },
-                                                                                                                         "Property":  "% Completitud Global Despues"
+                                                                                                                         "Property":  "Devoluciones Separadas"
                                                                                                                      }
                                                                                                      },
-                                                                                           "queryRef":  "_Medidas.% Completitud Global Despues",
-                                                                                           "nativeQueryRef":  "% Completitud Global Despues"
+                                                                                           "queryRef":  "_Medidas.Devoluciones Separadas",
+                                                                                           "nativeQueryRef":  "Devoluciones Separadas"
                                                                                        }
                                                                                    ]
                                                                }
@@ -42,7 +42,7 @@
                                                                                                      "color":  {
                                                                                                                    "expr":  {
                                                                                                                                 "Literal":  {
-                                                                                                                                                "Value":  "\u0027#2563EB\u0027"
+                                                                                                                                                "Value":  "\u0027#111827\u0027"
                                                                                                                                             }
                                                                                                                             }
                                                                                                                }
@@ -51,7 +51,7 @@
                                                                          "fontSize":  {
                                                                                           "expr":  {
                                                                                                        "Literal":  {
-                                                                                                                       "Value":  "20D"
+                                                                                                                       "Value":  "15.5D"
                                                                                                                    }
                                                                                                    }
                                                                                       },
@@ -93,7 +93,7 @@
                                                                                        "text":  {
                                                                                                     "expr":  {
                                                                                                                  "Literal":  {
-                                                                                                                                 "Value":  "\u0027COMPLETITUD GLOBAL (+2,9 pp)\u0027"
+                                                                                                                                 "Value":  "\u0027Devoluciones separadas\u0027"
                                                                                                                              }
                                                                                                              }
                                                                                                 },
@@ -102,7 +102,7 @@
                                                                                                                        "color":  {
                                                                                                                                      "expr":  {
                                                                                                                                                   "Literal":  {
-                                                                                                                                                                  "Value":  "\u0027#64748B\u0027"
+                                                                                                                                                                  "Value":  "\u0027#6B7280\u0027"
                                                                                                                                                               }
                                                                                                                                               }
                                                                                                                                  }
@@ -111,7 +111,7 @@
                                                                                        "fontSize":  {
                                                                                                         "expr":  {
                                                                                                                      "Literal":  {
-                                                                                                                                     "Value":  "9D"
+                                                                                                                                     "Value":  "8.8D"
                                                                                                                                  }
                                                                                                                  }
                                                                                                     },

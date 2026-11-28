@@ -2,11 +2,11 @@
     "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
     "name":  "p1visb00000000000002",
     "position":  {
-                     "x":  542,
-                     "y":  206,
+                     "x":  660,
+                     "y":  184,
                      "z":  2001,
-                     "height":  450,
-                     "width":  704,
+                     "height":  478,
+                     "width":  594,
                      "tabOrder":  2001
                  },
     "visual":  {
@@ -28,7 +28,7 @@
                                                                                                      },
                                                                                            "queryRef":  "auditoria_calidad.Metrica",
                                                                                            "nativeQueryRef":  "Metrica",
-                                                                                           "displayName":  "Métrica de Calidad"
+                                                                                           "displayName":  "Indicador evaluado"
                                                                                        },
                                                                                        {
                                                                                            "field":  {
@@ -88,7 +88,7 @@
                                                                                                      },
                                                                                            "queryRef":  "Sum(auditoria_calidad.Variacion_Absoluta)",
                                                                                            "nativeQueryRef":  "Variacion_Absoluta",
-                                                                                           "displayName":  "Variación"
+                                                                                           "displayName":  "Diferencia"
                                                                                        },
                                                                                        {
                                                                                            "field":  {
@@ -103,7 +103,7 @@
                                                                                                      },
                                                                                            "queryRef":  "auditoria_calidad.Estado_Validacion",
                                                                                            "nativeQueryRef":  "Estado_Validacion",
-                                                                                           "displayName":  "Estado"
+                                                                                           "displayName":  "Resultado"
                                                                                        }
                                                                                    ]
                                                                }
@@ -140,14 +140,14 @@
                                                                                        "text":  {
                                                                                                     "expr":  {
                                                                                                                  "Literal":  {
-                                                                                                                                 "Value":  "\u0027Matriz Comparativa de Auditoría (Antes vs. Después)\u0027"
+                                                                                                                                 "Value":  "\u0027Detalle de validaciones Antes vs. Después\u0027"
                                                                                                                              }
                                                                                                              }
                                                                                                 },
                                                                                        "fontSize":  {
                                                                                                         "expr":  {
                                                                                                                      "Literal":  {
-                                                                                                                                     "Value":  "10.5D"
+                                                                                                                                     "Value":  "10D"
                                                                                                                                  }
                                                                                                                  }
                                                                                                     }

@@ -1,10 +1,10 @@
 {
     "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
     "pageOrder":  [
-                      "p0iniciomenu00000000",
+                      "p0resumengeneral0000",
                       "p1auditoriacalidad01",
-                      "p2comercialrfm000002",
-                      "p3altonivelml0000003"
+                      "p2ventasycatalogo002",
+                      "p3segmentacionrfm003"
                   ],
-    "activePageName":  "p0iniciomenu00000000"
+    "activePageName":  "p0resumengeneral0000"
 }

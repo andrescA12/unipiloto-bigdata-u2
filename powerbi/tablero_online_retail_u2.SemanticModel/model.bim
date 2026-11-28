@@ -157,6 +157,13 @@
                                                          "lineageTag":  "b4654467-8cd8-47ce-8a91-98493717eb43",
                                                          "sourceColumn":  "EsOutlierModeradoIQR",
                                                          "summarizeBy":  "none"
+                                                     },
+                                                     {
+                                                         "name":  "TipoPedidoIQR",
+                                                         "dataType":  "string",
+                                                         "type":  "calculated",
+                                                         "expression":  "IF(gold_fact_ventas[EsOutlierModeradoIQR], \"Atípico IQR (\u003e £38)\", \"Pedido regular\")",
+                                                         "summarizeBy":  "none"
                                                      }
                                                  ],
                                      "lineageTag":  "018e2a64-c939-43b8-b96a-090a49e8ceeb",
@@ -884,6 +891,30 @@
                                                           "expression":  "CALCULATE(AVERAGE(gold_dim_clientes_rfm[Frecuencia_Norm]), gold_dim_clientes_rfm[TipoCliente] = \"Registrado\")",
                                                           "formatString":  "0.00",
                                                           "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "Devoluciones Separadas",
+                                                          "expression":  "CALCULATE(SUM(auditoria_distribucion[Registros]), auditoria_distribucion[Categoria] = \"Silver Devoluciones\")",
+                                                          "formatString":  "#,0",
+                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                      },
+                                                      {
+                                                          "name":  "Registros en Cuarentena",
+                                                          "expression":  "CALCULATE(SUM(auditoria_distribucion[Registros]), CONTAINSSTRING(auditoria_distribucion[Categoria], \"Cuarentena\"))",
+                                                          "formatString":  "#,0",
+                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                      },
+                                                      {
+                                                          "name":  "Ventas Netas Top 7 Paises",
+                                                          "expression":  "VAR R = RANKX(ALLSELECTED(gold_fact_ventas[Country]), [Ventas Netas], , DESC, Dense) RETURN IF(R \u003c= 7, [Ventas Netas], BLANK())",
+                                                          "formatString":  "\"£\"#,0;-\"£\"#,0;\"£\"0",
+                                                          "displayFolder":  "02_Comercial_RFM"
+                                                      },
+                                                      {
+                                                          "name":  "Ventas Netas Top 7 Productos",
+                                                          "expression":  "VAR R = RANKX(ALLSELECTED(gold_dim_productos[DescriptionPrincipal]), [Ventas Netas], , DESC, Dense) RETURN IF(R \u003c= 7, [Ventas Netas], BLANK())",
+                                                          "formatString":  "\"£\"#,0;-\"£\"#,0;\"£\"0",
+                                                          "displayFolder":  "02_Comercial_RFM"
                                                       }
                                                   ],
                                      "partitions":  [

@@ -2,15 +2,15 @@
     "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
     "name":  "p1visc00000000000003",
     "position":  {
-                     "x":  34,
-                     "y":  452,
+                     "x":  232,
+                     "y":  434,
                      "z":  2002,
-                     "height":  204,
-                     "width":  472,
+                     "height":  228,
+                     "width":  398,
                      "tabOrder":  2002
                  },
     "visual":  {
-                   "visualType":  "donutChart",
+                   "visualType":  "clusteredBarChart",
                    "query":  {
                                  "queryState":  {
                                                     "Category":  {
@@ -27,7 +27,7 @@
                                                                                                                       }
                                                                                                        },
                                                                                              "queryRef":  "auditoria_distribucion.Categoria",
-                                                                                             "nativeQueryRef":  "Categoria",
+                                                                                             "nativeQueryRef":  "Causal",
                                                                                              "active":  true
                                                                                          }
                                                                                      ]
@@ -46,47 +46,108 @@
                                                                                                                 }
                                                                                                 },
                                                                                       "queryRef":  "_Medidas.Anomalias Gestionadas",
-                                                                                      "nativeQueryRef":  "Anomalias Gestionadas"
+                                                                                      "nativeQueryRef":  "Registros"
                                                                                   }
                                                                               ]
                                                           }
-                                                }
+                                                },
+                                 "sortDefinition":  {
+                                                        "sort":  [
+                                                                     {
+                                                                         "field":  {
+                                                                                       "Measure":  {
+                                                                                                       "Expression":  {
+                                                                                                                          "SourceRef":  {
+                                                                                                                                            "Entity":  "_Medidas"
+                                                                                                                                        }
+                                                                                                                      },
+                                                                                                       "Property":  "Anomalias Gestionadas"
+                                                                                                   }
+                                                                                   },
+                                                                         "direction":  "Descending"
+                                                                     }
+                                                                 ]
+                                                    }
                              },
                    "objects":  {
-                                   "legend":  [
-                                                  {
-                                                      "properties":  {
-                                                                         "show":  {
-                                                                                      "expr":  {
-                                                                                                   "Literal":  {
-                                                                                                                   "Value":  "true"
-                                                                                                               }
-                                                                                               }
-                                                                                  },
-                                                                         "position":  {
-                                                                                          "expr":  {
-                                                                                                       "Literal":  {
-                                                                                                                       "Value":  "\u0027RightCenter\u0027"
-                                                                                                                   }
+                                   "dataPoint":  [
+                                                     {
+                                                         "properties":  {
+                                                                            "fill":  {
+                                                                                         "solid":  {
+                                                                                                       "color":  {
+                                                                                                                     "expr":  {
+                                                                                                                                  "Literal":  {
+                                                                                                                                                  "Value":  "\u0027#991B1B\u0027"
+                                                                                                                                              }
+                                                                                                                              }
+                                                                                                                 }
                                                                                                    }
-                                                                                      },
-                                                                         "fontSize":  {
-                                                                                          "expr":  {
-                                                                                                       "Literal":  {
-                                                                                                                       "Value":  "8D"
-                                                                                                                   }
-                                                                                                   }
-                                                                                      },
-                                                                         "showTitle":  {
-                                                                                           "expr":  {
-                                                                                                        "Literal":  {
-                                                                                                                        "Value":  "false"
-                                                                                                                    }
-                                                                                                    }
-                                                                                       }
-                                                                     }
-                                                  }
-                                              ],
+                                                                                     }
+                                                                        }
+                                                     }
+                                                 ],
+                                   "categoryAxis":  [
+                                                        {
+                                                            "properties":  {
+                                                                               "show":  {
+                                                                                            "expr":  {
+                                                                                                         "Literal":  {
+                                                                                                                         "Value":  "true"
+                                                                                                                     }
+                                                                                                     }
+                                                                                        },
+                                                                               "showAxisTitle":  {
+                                                                                                     "expr":  {
+                                                                                                                  "Literal":  {
+                                                                                                                                  "Value":  "false"
+                                                                                                                              }
+                                                                                                              }
+                                                                                                 },
+                                                                               "fontSize":  {
+                                                                                                "expr":  {
+                                                                                                             "Literal":  {
+                                                                                                                             "Value":  "8.2D"
+                                                                                                                         }
+                                                                                                         }
+                                                                                            },
+                                                                               "minimumCategoryWidth":  {
+                                                                                                            "expr":  {
+                                                                                                                         "Literal":  {
+                                                                                                                                         "Value":  "11D"
+                                                                                                                                     }
+                                                                                                                     }
+                                                                                                        },
+                                                                               "innerPadding":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "22L"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                           }
+                                                        }
+                                                    ],
+                                   "valueAxis":  [
+                                                     {
+                                                         "properties":  {
+                                                                            "show":  {
+                                                                                         "expr":  {
+                                                                                                      "Literal":  {
+                                                                                                                      "Value":  "false"
+                                                                                                                  }
+                                                                                                  }
+                                                                                     },
+                                                                            "showAxisTitle":  {
+                                                                                                  "expr":  {
+                                                                                                               "Literal":  {
+                                                                                                                               "Value":  "false"
+                                                                                                                           }
+                                                                                                           }
+                                                                                              }
+                                                                        }
+                                                     }
+                                                 ],
                                    "labels":  [
                                                   {
                                                       "properties":  {
@@ -97,17 +158,17 @@
                                                                                                                }
                                                                                                }
                                                                                   },
-                                                                         "labelStyle":  {
-                                                                                            "expr":  {
-                                                                                                         "Literal":  {
-                                                                                                                         "Value":  "\u0027Percent of total\u0027"
-                                                                                                                     }
-                                                                                                     }
-                                                                                        },
+                                                                         "labelDisplayUnits":  {
+                                                                                                   "expr":  {
+                                                                                                                "Literal":  {
+                                                                                                                                "Value":  "1D"
+                                                                                                                            }
+                                                                                                            }
+                                                                                               },
                                                                          "fontSize":  {
                                                                                           "expr":  {
                                                                                                        "Literal":  {
-                                                                                                                       "Value":  "8D"
+                                                                                                                       "Value":  "8.2D"
                                                                                                                    }
                                                                                                    }
                                                                                       }
@@ -129,14 +190,14 @@
                                                                                        "text":  {
                                                                                                     "expr":  {
                                                                                                                  "Literal":  {
-                                                                                                                                 "Value":  "\u0027Composición de 65.195 Anomalías Gestionadas\u0027"
+                                                                                                                                 "Value":  "\u0027Registros excluidos de ventas netas por causal (65.195)\u0027"
                                                                                                                              }
                                                                                                              }
                                                                                                 },
                                                                                        "fontSize":  {
                                                                                                         "expr":  {
                                                                                                                      "Literal":  {
-                                                                                                                                     "Value":  "10.5D"
+                                                                                                                                     "Value":  "10D"
                                                                                                                                  }
                                                                                                                  }
                                                                                                     }
