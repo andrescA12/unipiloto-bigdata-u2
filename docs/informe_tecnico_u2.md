@@ -13,7 +13,7 @@
 **Docente:** Sergio David Diaz Veru  
 **Grupo:** Equipo de trabajo Big Data 14  
 **Integrantes:** Daniel Felipe Rodríguez, Juan Camilo Vega, Andrés Camilo Rojas Pinto y Karen Linares  
-**Fecha:** [Mes y Año]  
+**Fecha:** Noviembre de 2026  
 
 ---
 
@@ -119,9 +119,9 @@ Adicionalmente, las **12 compuertas automáticas (`assert`)** de la Celda 4 veri
 
 *Figura 2.* Validación automatizada (`12 asserts`), tabla `auditoria_calidad` y perfilamiento de `silver_ventas` confirmando 0 % de nulos y rangos estrictamente positivos.
 
-`[INSERTAR CAPTURA: Figura 3 — Tablero Power BI (Página 1: Auditoría de Calidad y Página 2: Análisis Comercial y RFM)]`
+`[INSERTAR CAPTURA: Figura 3 — Tablero Ejecutivo en Power BI (Vistas: Auditoría de Calidad, Ventas y Catálogo, y Segmentación RFM)]`
 
-*Figura 3.* Visualización en Power BI Desktop de la trazabilidad Antes vs. Después (Página 1) y del comportamiento comercial por país, producto y segmento RFM (Página 2), reportando ventas netas de **£17.891.564,03** distribuidas en **39.312** facturas únicas, un ticket promedio de **£455,12**, **5.844** clientes registrados activos (donde el segmento *Campeones* —1.169 clientes— concentra £9.844.478,27, equivalente al 55,02 % del ingreso) y una participación de clientes invitados de **£2.412.878,44 (13,49 %)** sobre las ventas netas.
+*Figura 3.* Aplicación analítica de cuatro vistas construida en Power BI Desktop (*Resumen General*, *Auditoría de Calidad*, *Ventas y Catálogo* y *Segmentación RFM*), reportando ventas netas de **£17.891.564,03** distribuidas en **39.312** facturas únicas, un ticket promedio de **£455,12**, **5.844** clientes registrados activos (donde el segmento *Campeones* —1.169 clientes— concentra £9.844.478,27, equivalente al **55,02 %** del ingreso; y los pedidos mayoristas atípicos marcados por IQR representan el **45,31 %**) y una participación de clientes invitados de **£2.412.878,44 (13,49 %)** sobre las ventas netas.
 
 ---
 
