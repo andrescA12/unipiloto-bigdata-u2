@@ -3,7 +3,6 @@
     "datasetReference":  {
                              "byPath":  {
                                             "path":  "../tablero_online_retail_u2.SemanticModel"
-                                        },
-                             "byConnection":  null
+                                        }
                          }
 }

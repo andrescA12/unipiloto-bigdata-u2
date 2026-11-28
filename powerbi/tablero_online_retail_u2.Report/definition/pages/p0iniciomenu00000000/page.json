@@ -1,0 +1,50 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+    "name":  "p0iniciomenu00000000",
+    "displayName":  "00 · Inicio",
+    "displayOption":  "FitToPage",
+    "height":  720,
+    "width":  1280,
+    "objects":  {
+                    "background":  [
+                                       {
+                                           "properties":  {
+                                                              "image":  {
+                                                                            "image":  {
+                                                                                          "name":  {
+                                                                                                       "expr":  {
+                                                                                                                    "Literal":  {
+                                                                                                                                    "Value":  "\u0027bg_p0_inicio_menu.png\u0027"
+                                                                                                                                }
+                                                                                                                }
+                                                                                                   },
+                                                                                          "url":  {
+                                                                                                      "expr":  {
+                                                                                                                   "ResourcePackageItem":  {
+                                                                                                                                               "PackageName":  "RegisteredResources",
+                                                                                                                                               "PackageType":  1,
+                                                                                                                                               "ItemName":  "bg_p0_inicio_menu.png"
+                                                                                                                                           }
+                                                                                                               }
+                                                                                                  },
+                                                                                          "scaling":  {
+                                                                                                          "expr":  {
+                                                                                                                       "Literal":  {
+                                                                                                                                       "Value":  "\u0027Fit\u0027"
+                                                                                                                                   }
+                                                                                                                   }
+                                                                                                      }
+                                                                                      }
+                                                                        },
+                                                              "transparency":  {
+                                                                                   "expr":  {
+                                                                                                "Literal":  {
+                                                                                                                "Value":  "0D"
+                                                                                                            }
+                                                                                            }
+                                                                               }
+                                                          }
+                                       }
+                                   ]
+                }
+}

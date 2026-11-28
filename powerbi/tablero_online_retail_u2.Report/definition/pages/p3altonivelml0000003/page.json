@@ -1,0 +1,50 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+    "name":  "p3altonivelml0000003",
+    "displayName":  "03 · Alto Nivel y ML",
+    "displayOption":  "FitToPage",
+    "height":  720,
+    "width":  1280,
+    "objects":  {
+                    "background":  [
+                                       {
+                                           "properties":  {
+                                                              "image":  {
+                                                                            "image":  {
+                                                                                          "name":  {
+                                                                                                       "expr":  {
+                                                                                                                    "Literal":  {
+                                                                                                                                    "Value":  "\u0027bg_p3_alto_nivel_ml.png\u0027"
+                                                                                                                                }
+                                                                                                                }
+                                                                                                   },
+                                                                                          "url":  {
+                                                                                                      "expr":  {
+                                                                                                                   "ResourcePackageItem":  {
+                                                                                                                                               "PackageName":  "RegisteredResources",
+                                                                                                                                               "PackageType":  1,
+                                                                                                                                               "ItemName":  "bg_p3_alto_nivel_ml.png"
+                                                                                                                                           }
+                                                                                                               }
+                                                                                                  },
+                                                                                          "scaling":  {
+                                                                                                          "expr":  {
+                                                                                                                       "Literal":  {
+                                                                                                                                       "Value":  "\u0027Fit\u0027"
+                                                                                                                                   }
+                                                                                                                   }
+                                                                                                      }
+                                                                                      }
+                                                                        },
+                                                              "transparency":  {
+                                                                                   "expr":  {
+                                                                                                "Literal":  {
+                                                                                                                "Value":  "0D"
+                                                                                                            }
+                                                                                            }
+                                                                               }
+                                                          }
+                                       }
+                                   ]
+                }
+}

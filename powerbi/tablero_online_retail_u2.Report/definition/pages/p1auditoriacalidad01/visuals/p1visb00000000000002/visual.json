@@ -1,0 +1,172 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+    "name":  "p1visb00000000000002",
+    "position":  {
+                     "x":  542,
+                     "y":  206,
+                     "z":  2001,
+                     "height":  450,
+                     "width":  704,
+                     "tabOrder":  2001
+                 },
+    "visual":  {
+                   "visualType":  "tableEx",
+                   "query":  {
+                                 "queryState":  {
+                                                    "Values":  {
+                                                                   "projections":  [
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "auditoria_calidad"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Metrica"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "auditoria_calidad.Metrica",
+                                                                                           "nativeQueryRef":  "Metrica",
+                                                                                           "displayName":  "Métrica de Calidad"
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Aggregation":  {
+                                                                                                                             "Expression":  {
+                                                                                                                                                "Column":  {
+                                                                                                                                                               "Expression":  {
+                                                                                                                                                                                  "SourceRef":  {
+                                                                                                                                                                                                    "Entity":  "auditoria_calidad"
+                                                                                                                                                                                                }
+                                                                                                                                                                              },
+                                                                                                                                                               "Property":  "Valor_Antes_Bronce"
+                                                                                                                                                           }
+                                                                                                                                            },
+                                                                                                                             "Function":  0
+                                                                                                                         }
+                                                                                                     },
+                                                                                           "queryRef":  "Sum(auditoria_calidad.Valor_Antes_Bronce)",
+                                                                                           "nativeQueryRef":  "Valor_Antes_Bronce",
+                                                                                           "displayName":  "Antes"
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Aggregation":  {
+                                                                                                                             "Expression":  {
+                                                                                                                                                "Column":  {
+                                                                                                                                                               "Expression":  {
+                                                                                                                                                                                  "SourceRef":  {
+                                                                                                                                                                                                    "Entity":  "auditoria_calidad"
+                                                                                                                                                                                                }
+                                                                                                                                                                              },
+                                                                                                                                                               "Property":  "Valor_Despues_Silver"
+                                                                                                                                                           }
+                                                                                                                                            },
+                                                                                                                             "Function":  0
+                                                                                                                         }
+                                                                                                     },
+                                                                                           "queryRef":  "Sum(auditoria_calidad.Valor_Despues_Silver)",
+                                                                                           "nativeQueryRef":  "Valor_Despues_Silver",
+                                                                                           "displayName":  "Después"
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Aggregation":  {
+                                                                                                                             "Expression":  {
+                                                                                                                                                "Column":  {
+                                                                                                                                                               "Expression":  {
+                                                                                                                                                                                  "SourceRef":  {
+                                                                                                                                                                                                    "Entity":  "auditoria_calidad"
+                                                                                                                                                                                                }
+                                                                                                                                                                              },
+                                                                                                                                                               "Property":  "Variacion_Absoluta"
+                                                                                                                                                           }
+                                                                                                                                            },
+                                                                                                                             "Function":  0
+                                                                                                                         }
+                                                                                                     },
+                                                                                           "queryRef":  "Sum(auditoria_calidad.Variacion_Absoluta)",
+                                                                                           "nativeQueryRef":  "Variacion_Absoluta",
+                                                                                           "displayName":  "Variación"
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "auditoria_calidad"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Estado_Validacion"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "auditoria_calidad.Estado_Validacion",
+                                                                                           "nativeQueryRef":  "Estado_Validacion",
+                                                                                           "displayName":  "Estado"
+                                                                                       }
+                                                                                   ]
+                                                               }
+                                                },
+                                 "sortDefinition":  {
+                                                        "sort":  [
+                                                                     {
+                                                                         "field":  {
+                                                                                       "Column":  {
+                                                                                                      "Expression":  {
+                                                                                                                         "SourceRef":  {
+                                                                                                                                           "Entity":  "auditoria_calidad"
+                                                                                                                                       }
+                                                                                                                     },
+                                                                                                      "Property":  "Metrica"
+                                                                                                  }
+                                                                                   },
+                                                                         "direction":  "Ascending"
+                                                                     }
+                                                                 ]
+                                                    }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Matriz Comparativa de Auditoría (Antes vs. Después)\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "fontSize":  {
+                                                                                                        "expr":  {
+                                                                                                                     "Literal":  {
+                                                                                                                                     "Value":  "10.5D"
+                                                                                                                                 }
+                                                                                                                 }
+                                                                                                    }
+                                                                                   }
+                                                                }
+                                                            ],
+                                                  "background":  [
+                                                                     {
+                                                                         "properties":  {
+                                                                                            "show":  {
+                                                                                                         "expr":  {
+                                                                                                                      "Literal":  {
+                                                                                                                                      "Value":  "false"
+                                                                                                                                  }
+                                                                                                                  }
+                                                                                                     }
+                                                                                        }
+                                                                     }
+                                                                 ]
+                                              }
+               }
+}

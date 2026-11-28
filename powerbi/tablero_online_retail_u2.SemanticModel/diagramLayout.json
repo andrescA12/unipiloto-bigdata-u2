@@ -1,0 +1,113 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 830.41545325440109,
+            "y": 325.54550310927618
+          },
+          "nodeIndex": "_Medidas",
+          "nodeLineageTag": "f7386b4d-7b7f-4e8b-b77b-310ed8ea556e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1114.4154532544012,
+            "y": 351.54550310927618
+          },
+          "nodeIndex": "auditoria_calidad",
+          "nodeLineageTag": "d240ed1e-3034-403b-8d90-eb3ce56aea69",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1398.4154532544012,
+            "y": 387.54550310927618
+          },
+          "nodeIndex": "auditoria_distribucion",
+          "nodeLineageTag": "595b2615-d003-4218-8dee-4ae21ac245e0",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 653.09100621855214
+          },
+          "nodeIndex": "dim_calendario",
+          "nodeLineageTag": "6c040503-d44f-4fd3-b5d2-0fbe257ccaed",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 596.41545325440109,
+            "y": 61.615935991453512
+          },
+          "nodeIndex": "gold_dim_clientes_rfm",
+          "nodeLineageTag": "42e654b4-36ff-4621-8467-e4672dbdc391",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 165.32539550528594,
+            "y": -50
+          },
+          "nodeIndex": "gold_dim_productos",
+          "nodeLineageTag": "a78a9007-730b-4ee3-aca1-6aadff5806de",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 311.01512519915406,
+            "y": 299.67873304991946
+          },
+          "nodeIndex": "gold_fact_ventas",
+          "nodeLineageTag": "e00f1eca-9cb2-49df-84ed-31814be4bb18",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

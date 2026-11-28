@@ -1,20 +1,50 @@
 {
-    "compatibilityLevel":  1567,
+    "compatibilityLevel":  1606,
     "model":  {
+                  "annotations":  [
+                                      {
+                                          "name":  "PBI_ProTooling",
+                                          "value":  "[\"DevMode\"]"
+                                      }
+                                  ],
                   "culture":  "es-CO",
-                  "defaultPowerBIDataSourceVersion":  "powerBI_V3",
-                  "sourceQueryCulture":  "en-US",
                   "dataAccessOptions":  {
                                             "legacyRedirects":  true,
                                             "returnErrorValuesAsNull":  true
                                         },
+                  "defaultPowerBIDataSourceVersion":  "powerBI_V3",
                   "expressions":  [
                                       {
                                           "name":  "RutaExports",
+                                          "expression":  "\"E:\\unipiloto-bigdata-u2\\data\\exports\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
                                           "kind":  "m",
-                                          "expression":  "\"E:\\unipiloto-bigdata-u2\\data\\exports\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+                                          "lineageTag":  "50b21a88-73bb-45e1-ba7e-7ede0e2046ab"
                                       }
                                   ],
+                  "relationships":  [
+                                        {
+                                            "name":  "rel_productos_ventas",
+                                            "fromColumn":  "StockCode",
+                                            "fromTable":  "gold_fact_ventas",
+                                            "toColumn":  "StockCode",
+                                            "toTable":  "gold_dim_productos"
+                                        },
+                                        {
+                                            "name":  "rel_clientes_ventas",
+                                            "fromColumn":  "CustomerID",
+                                            "fromTable":  "gold_fact_ventas",
+                                            "toColumn":  "CustomerID",
+                                            "toTable":  "gold_dim_clientes_rfm"
+                                        },
+                                        {
+                                            "name":  "rel_calendario_ventas",
+                                            "fromColumn":  "FechaFactura",
+                                            "fromTable":  "gold_fact_ventas",
+                                            "toColumn":  "Date",
+                                            "toTable":  "dim_calendario"
+                                        }
+                                    ],
+                  "sourceQueryCulture":  "en-US",
                   "tables":  [
                                  {
                                      "name":  "gold_fact_ventas",
@@ -22,104 +52,119 @@
                                                      {
                                                          "name":  "VentaKey",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "VentaKey"
+                                                         "lineageTag":  "bf34e9f0-5614-4548-b261-44a7ef289033",
+                                                         "sourceColumn":  "VentaKey",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Invoice",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "Invoice"
+                                                         "lineageTag":  "a177722a-385e-4db0-b9f2-134dfa6ec499",
+                                                         "sourceColumn":  "Invoice",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "InvoiceDate",
                                                          "dataType":  "dateTime",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "InvoiceDate"
+                                                         "lineageTag":  "8b3e27e4-70b1-4c3e-b512-79da4b3b3b5d",
+                                                         "sourceColumn":  "InvoiceDate",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "FechaFactura",
                                                          "dataType":  "dateTime",
-                                                         "summarizeBy":  "none",
+                                                         "formatString":  "Short Date",
+                                                         "lineageTag":  "b56937fb-424f-4cfa-afc1-54a41f2d4dfb",
                                                          "sourceColumn":  "FechaFactura",
-                                                         "formatString":  "Short Date"
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Anio",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "Anio"
+                                                         "lineageTag":  "ed173d7f-85f6-41b0-ba22-4924216cb01b",
+                                                         "sourceColumn":  "Anio",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Mes",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "Mes"
+                                                         "lineageTag":  "19fcebea-8701-4e9c-9f30-3ba39084e340",
+                                                         "sourceColumn":  "Mes",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "AnioMes",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "AnioMes"
+                                                         "lineageTag":  "a834b580-68d2-441d-ac78-c9eae7f7de9d",
+                                                         "sourceColumn":  "AnioMes",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "StockCode",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "StockCode"
+                                                         "lineageTag":  "ae002337-bf9c-42a5-b017-4d8690b51669",
+                                                         "sourceColumn":  "StockCode",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "CustomerID",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "CustomerID"
+                                                         "lineageTag":  "47a1d9f5-ff6f-4080-baf6-dd2da4010ef1",
+                                                         "sourceColumn":  "CustomerID",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "TipoCliente",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "TipoCliente"
+                                                         "lineageTag":  "d7d4375a-0990-4837-a2b1-e711d70418ea",
+                                                         "sourceColumn":  "TipoCliente",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Country",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "Country"
+                                                         "lineageTag":  "d3730060-05c4-450b-ac87-57dc31917913",
+                                                         "sourceColumn":  "Country",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Quantity",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "#,0",
+                                                         "lineageTag":  "d39a2f45-c829-470a-9c5c-a85b993005fd",
                                                          "sourceColumn":  "Quantity",
-                                                         "formatString":  "#,0"
+                                                         "summarizeBy":  "sum"
                                                      },
                                                      {
                                                          "name":  "Price",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "\"£\"#,0.00",
+                                                         "lineageTag":  "8f748d8e-5bfa-408a-be36-cb1374f36af8",
                                                          "sourceColumn":  "Price",
-                                                         "formatString":  "\"£\"#,0.00"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "TotalVenta",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "\"£\"#,0.00",
+                                                         "lineageTag":  "440aca79-d012-4379-a10b-6ab334c6d4c1",
                                                          "sourceColumn":  "TotalVenta",
-                                                         "formatString":  "\"£\"#,0.00"
+                                                         "summarizeBy":  "sum"
                                                      },
                                                      {
                                                          "name":  "EsOutlierModeradoIQR",
                                                          "dataType":  "boolean",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "EsOutlierModeradoIQR"
+                                                         "lineageTag":  "b4654467-8cd8-47ce-8a91-98493717eb43",
+                                                         "sourceColumn":  "EsOutlierModeradoIQR",
+                                                         "summarizeBy":  "none"
                                                      }
                                                  ],
+                                     "lineageTag":  "018e2a64-c939-43b8-b96a-090a49e8ceeb",
                                      "partitions":  [
                                                         {
                                                             "name":  "gold_fact_ventas",
                                                             "mode":  "import",
                                                             "source":  {
-                                                                           "type":  "m",
                                                                            "expression":  [
                                                                                               "let",
                                                                                               "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\gold_fact_ventas.csv\"), [Delimiter=\",\", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -127,7 +172,8 @@
                                                                                               "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"VentaKey\", Int64.Type}, {\"Invoice\", type text}, {\"InvoiceDate\", type datetimezone}, {\"FechaFactura\", type date}, {\"Anio\", Int64.Type}, {\"Mes\", Int64.Type}, {\"AnioMes\", type text}, {\"StockCode\", type text}, {\"CustomerID\", Int64.Type}, {\"TipoCliente\", type text}, {\"Country\", type text}, {\"Quantity\", Int64.Type}, {\"Price\", type number}, {\"TotalVenta\", type number}, {\"EsOutlierModeradoIQR\", type logical}}, \"en-US\")",
                                                                                               "in",
                                                                                               "    Tipos"
-                                                                                          ]
+                                                                                          ],
+                                                                           "type":  "m"
                                                                        }
                                                         }
                                                     ]
@@ -138,72 +184,81 @@
                                                      {
                                                          "name":  "StockCode",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
+                                                         "isKey":  true,
+                                                         "lineageTag":  "75f3fc2c-98e8-4352-9f80-0b23c9b34806",
                                                          "sourceColumn":  "StockCode",
-                                                         "isKey":  true
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "DescriptionPrincipal",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "DescriptionPrincipal"
+                                                         "lineageTag":  "6e2a157a-d971-4737-990e-91a7a2909664",
+                                                         "sourceColumn":  "DescriptionPrincipal",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "PrecioPromedio",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "\"£\"#,0.00",
+                                                         "lineageTag":  "553f691a-e817-4c53-99d1-dfbc862f4fbe",
                                                          "sourceColumn":  "PrecioPromedio",
-                                                         "formatString":  "\"£\"#,0.00"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "PrecioMin",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "min",
+                                                         "formatString":  "\"£\"#,0.00",
+                                                         "lineageTag":  "3fd9f348-6de2-4355-a906-52ac49382443",
                                                          "sourceColumn":  "PrecioMin",
-                                                         "formatString":  "\"£\"#,0.00"
+                                                         "summarizeBy":  "min"
                                                      },
                                                      {
                                                          "name":  "PrecioMax",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "max",
+                                                         "formatString":  "\"£\"#,0.00",
+                                                         "lineageTag":  "3446917a-938a-4a3d-84a1-bed89d96b42c",
                                                          "sourceColumn":  "PrecioMax",
-                                                         "formatString":  "\"£\"#,0.00"
+                                                         "summarizeBy":  "max"
                                                      },
                                                      {
                                                          "name":  "UnidadesVendidas",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "#,0",
+                                                         "lineageTag":  "a1fd804e-282b-4263-a4bb-4ad50f9e07a1",
                                                          "sourceColumn":  "UnidadesVendidas",
-                                                         "formatString":  "#,0"
+                                                         "summarizeBy":  "sum"
                                                      },
                                                      {
                                                          "name":  "IngresoTotal",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "\"£\"#,0.00",
+                                                         "lineageTag":  "2a6b82a9-e9a5-4c81-90ea-f043dbbebec3",
                                                          "sourceColumn":  "IngresoTotal",
-                                                         "formatString":  "\"£\"#,0.00"
+                                                         "summarizeBy":  "sum"
                                                      },
                                                      {
                                                          "name":  "NumFacturas",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "#,0",
+                                                         "lineageTag":  "cc840437-9547-4c1e-859f-58fca6e1e8d6",
                                                          "sourceColumn":  "NumFacturas",
-                                                         "formatString":  "#,0"
+                                                         "summarizeBy":  "sum"
                                                      },
                                                      {
                                                          "name":  "NumClientes",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "#,0",
+                                                         "lineageTag":  "af90f924-e6d7-4e4b-9314-1a37917b0cb5",
                                                          "sourceColumn":  "NumClientes",
-                                                         "formatString":  "#,0"
+                                                         "summarizeBy":  "sum"
                                                      }
                                                  ],
+                                     "lineageTag":  "c128fb12-270e-4c7f-afa5-fa53a44c1694",
                                      "partitions":  [
                                                         {
                                                             "name":  "gold_dim_productos",
                                                             "mode":  "import",
                                                             "source":  {
-                                                                           "type":  "m",
                                                                            "expression":  [
                                                                                               "let",
                                                                                               "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\gold_dim_productos.csv\"), [Delimiter=\",\", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -211,7 +266,8 @@
                                                                                               "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"StockCode\", type text}, {\"DescriptionPrincipal\", type text}, {\"PrecioPromedio\", type number}, {\"PrecioMin\", type number}, {\"PrecioMax\", type number}, {\"UnidadesVendidas\", Int64.Type}, {\"IngresoTotal\", type number}, {\"NumFacturas\", Int64.Type}, {\"NumClientes\", Int64.Type}}, \"en-US\")",
                                                                                               "in",
                                                                                               "    Tipos"
-                                                                                          ]
+                                                                                          ],
+                                                                           "type":  "m"
                                                                        }
                                                         }
                                                     ]
@@ -222,112 +278,127 @@
                                                      {
                                                          "name":  "CustomerID",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
+                                                         "isKey":  true,
+                                                         "lineageTag":  "762af406-6e12-442e-bdcd-b82605f1e7c5",
                                                          "sourceColumn":  "CustomerID",
-                                                         "isKey":  true
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "TipoCliente",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "TipoCliente"
+                                                         "lineageTag":  "5e26c83d-ff48-4def-91da-93bbff1e38dc",
+                                                         "sourceColumn":  "TipoCliente",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "PrimeraCompra",
                                                          "dataType":  "dateTime",
-                                                         "summarizeBy":  "none",
+                                                         "formatString":  "Short Date",
+                                                         "lineageTag":  "50b2b81e-58ee-43ad-a8b9-2bc151bc8bae",
                                                          "sourceColumn":  "PrimeraCompra",
-                                                         "formatString":  "Short Date"
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "UltimaCompra",
                                                          "dataType":  "dateTime",
-                                                         "summarizeBy":  "none",
+                                                         "formatString":  "Short Date",
+                                                         "lineageTag":  "c1e14912-e2fc-4fff-a9b8-85693d5e66f9",
                                                          "sourceColumn":  "UltimaCompra",
-                                                         "formatString":  "Short Date"
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "RecenciaDias",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "#,0",
+                                                         "lineageTag":  "7ec1214d-eb99-42ab-bb1a-b1e657a363fe",
                                                          "sourceColumn":  "RecenciaDias",
-                                                         "formatString":  "#,0"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "Frecuencia",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "#,0",
+                                                         "lineageTag":  "272bf6ca-a272-41cc-a7d0-bedb2a4976f0",
                                                          "sourceColumn":  "Frecuencia",
-                                                         "formatString":  "#,0"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "ValorMonetario",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "\"£\"#,0.00",
+                                                         "lineageTag":  "a80dfddb-9662-4b8f-a282-ebd1395dfd34",
                                                          "sourceColumn":  "ValorMonetario",
-                                                         "formatString":  "\"£\"#,0.00"
+                                                         "summarizeBy":  "sum"
                                                      },
                                                      {
                                                          "name":  "UnidadesTotales",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "#,0",
+                                                         "lineageTag":  "dab4fcd0-8841-42f4-8da9-46049ab0211d",
                                                          "sourceColumn":  "UnidadesTotales",
-                                                         "formatString":  "#,0"
+                                                         "summarizeBy":  "sum"
                                                      },
                                                      {
                                                          "name":  "TicketPromedio",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "\"£\"#,0.00",
+                                                         "lineageTag":  "a0475c9d-d3ca-4790-824e-0b5444d0ab78",
                                                          "sourceColumn":  "TicketPromedio",
-                                                         "formatString":  "\"£\"#,0.00"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "PaisPrincipal",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "PaisPrincipal"
+                                                         "lineageTag":  "082faf16-999d-4ef9-a77c-44a122b769a5",
+                                                         "sourceColumn":  "PaisPrincipal",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Recencia_Norm",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "0.0000",
+                                                         "lineageTag":  "cb6ea27b-83f1-4c33-9806-d09ef0c18f0c",
                                                          "sourceColumn":  "Recencia_Norm",
-                                                         "formatString":  "0.0000"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "Frecuencia_Norm",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "0.0000",
+                                                         "lineageTag":  "96f48f49-b6fd-4c30-b1d6-10df6c11d90c",
                                                          "sourceColumn":  "Frecuencia_Norm",
-                                                         "formatString":  "0.0000"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "Monetario_Norm",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "0.0000",
+                                                         "lineageTag":  "bb8673f9-9716-4dbd-9ac7-7d0c85fe63c9",
                                                          "sourceColumn":  "Monetario_Norm",
-                                                         "formatString":  "0.0000"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "ScoreRFM_Compuesto",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "average",
+                                                         "formatString":  "0.0000",
+                                                         "lineageTag":  "c90aa72d-5a5c-4bfe-90f4-b3ddbaf5a419",
                                                          "sourceColumn":  "ScoreRFM_Compuesto",
-                                                         "formatString":  "0.0000"
+                                                         "summarizeBy":  "average"
                                                      },
                                                      {
                                                          "name":  "SegmentoRFM",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "SegmentoRFM"
+                                                         "lineageTag":  "432f273e-afe6-48de-8f18-890d8f8cbab6",
+                                                         "sourceColumn":  "SegmentoRFM",
+                                                         "summarizeBy":  "none"
                                                      }
                                                  ],
+                                     "lineageTag":  "052cbead-335f-45eb-ae11-cf266708fe36",
                                      "partitions":  [
                                                         {
                                                             "name":  "gold_dim_clientes_rfm",
                                                             "mode":  "import",
                                                             "source":  {
-                                                                           "type":  "m",
                                                                            "expression":  [
                                                                                               "let",
                                                                                               "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\gold_dim_clientes_rfm.csv\"), [Delimiter=\",\", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -335,7 +406,8 @@
                                                                                               "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"CustomerID\", Int64.Type}, {\"TipoCliente\", type text}, {\"PrimeraCompra\", type date}, {\"UltimaCompra\", type date}, {\"RecenciaDias\", Int64.Type}, {\"Frecuencia\", Int64.Type}, {\"ValorMonetario\", type number}, {\"UnidadesTotales\", Int64.Type}, {\"TicketPromedio\", type number}, {\"PaisPrincipal\", type text}, {\"Recencia_Norm\", type number}, {\"Frecuencia_Norm\", type number}, {\"Monetario_Norm\", type number}, {\"ScoreRFM_Compuesto\", type number}, {\"SegmentoRFM\", type text}}, \"en-US\")",
                                                                                               "in",
                                                                                               "    Tipos"
-                                                                                          ]
+                                                                                          ],
+                                                                           "type":  "m"
                                                                        }
                                                         }
                                                     ]
@@ -346,56 +418,63 @@
                                                      {
                                                          "name":  "Orden",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "Orden"
+                                                         "lineageTag":  "f52d2766-cd69-43d7-bc26-5b765d6b696b",
+                                                         "sourceColumn":  "Orden",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Metrica",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "c4386dfa-7f51-4072-9fde-ad25c2c74b85",
+                                                         "sortByColumn":  "Orden",
                                                          "sourceColumn":  "Metrica",
-                                                         "sortByColumn":  "Orden"
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Valor_Antes_Bronce",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "none",
+                                                         "formatString":  "#,0.##",
+                                                         "lineageTag":  "31944b38-bc51-4633-82e9-24185b6b9f8a",
                                                          "sourceColumn":  "Valor_Antes_Bronce",
-                                                         "formatString":  "#,0.##"
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Valor_Despues_Silver",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "none",
+                                                         "formatString":  "#,0.##",
+                                                         "lineageTag":  "01fff8b3-e61f-49f5-8830-9ba03f9db476",
                                                          "sourceColumn":  "Valor_Despues_Silver",
-                                                         "formatString":  "#,0.##"
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Variacion_Absoluta",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "none",
+                                                         "formatString":  "+#,0.##;-#,0.##;0",
+                                                         "lineageTag":  "6bb7bbf2-1b06-465d-b80a-c54693fc15af",
                                                          "sourceColumn":  "Variacion_Absoluta",
-                                                         "formatString":  "+#,0.##;-#,0.##;0"
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Unidad",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "Unidad"
+                                                         "lineageTag":  "0f0b96bb-e1e5-4040-8a5e-45a995535ce3",
+                                                         "sourceColumn":  "Unidad",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Estado_Validacion",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "Estado_Validacion"
+                                                         "lineageTag":  "b302d84f-f0fd-4ae6-aa37-831e9a9538d2",
+                                                         "sourceColumn":  "Estado_Validacion",
+                                                         "summarizeBy":  "none"
                                                      }
                                                  ],
+                                     "lineageTag":  "9b82ea30-8cad-4f40-8fd0-a5dd79ef32f7",
                                      "partitions":  [
                                                         {
                                                             "name":  "auditoria_calidad",
                                                             "mode":  "import",
                                                             "source":  {
-                                                                           "type":  "m",
                                                                            "expression":  [
                                                                                               "let",
                                                                                               "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\auditoria_calidad.csv\"), [Delimiter=\",\", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -403,7 +482,8 @@
                                                                                               "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"Orden\", Int64.Type}, {\"Metrica\", type text}, {\"Valor_Antes_Bronce\", type number}, {\"Valor_Despues_Silver\", type number}, {\"Variacion_Absoluta\", type number}, {\"Unidad\", type text}, {\"Estado_Validacion\", type text}}, \"en-US\")",
                                                                                               "in",
                                                                                               "    Tipos"
-                                                                                          ]
+                                                                                          ],
+                                                                           "type":  "m"
                                                                        }
                                                         }
                                                     ]
@@ -414,37 +494,41 @@
                                                      {
                                                          "name":  "Orden",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "sourceColumn":  "Orden"
+                                                         "lineageTag":  "4ff0dec2-16d5-478a-bee9-c45417f2ea01",
+                                                         "sourceColumn":  "Orden",
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Categoria",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "1090cb10-f20d-4b64-acb1-24c5b10f28ec",
+                                                         "sortByColumn":  "Orden",
                                                          "sourceColumn":  "Categoria",
-                                                         "sortByColumn":  "Orden"
+                                                         "summarizeBy":  "none"
                                                      },
                                                      {
                                                          "name":  "Registros",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "sum",
+                                                         "formatString":  "#,0",
+                                                         "lineageTag":  "d5386b6d-d5eb-469e-9834-48532cc48b28",
                                                          "sourceColumn":  "Registros",
-                                                         "formatString":  "#,0"
+                                                         "summarizeBy":  "sum"
                                                      },
                                                      {
                                                          "name":  "Porcentaje_Sobre_Bronce",
                                                          "dataType":  "double",
-                                                         "summarizeBy":  "none",
+                                                         "formatString":  "0.00",
+                                                         "lineageTag":  "acc57339-e876-415e-bb50-8ef14a014828",
                                                          "sourceColumn":  "Porcentaje_Sobre_Bronce",
-                                                         "formatString":  "0.00"
+                                                         "summarizeBy":  "none"
                                                      }
                                                  ],
+                                     "lineageTag":  "201000c4-74f2-4707-a2a3-925d0c9a9b0b",
                                      "partitions":  [
                                                         {
                                                             "name":  "auditoria_distribucion",
                                                             "mode":  "import",
                                                             "source":  {
-                                                                           "type":  "m",
                                                                            "expression":  [
                                                                                               "let",
                                                                                               "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\auditoria_distribucion.csv\"), [Delimiter=\",\", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -452,78 +536,93 @@
                                                                                               "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"Orden\", Int64.Type}, {\"Categoria\", type text}, {\"Registros\", Int64.Type}, {\"Porcentaje_Sobre_Bronce\", type number}}, \"en-US\")",
                                                                                               "in",
                                                                                               "    Tipos"
-                                                                                          ]
+                                                                                          ],
+                                                                           "type":  "m"
                                                                        }
                                                         }
                                                     ]
                                  },
                                  {
                                      "name":  "dim_calendario",
-                                     "dataCategory":  "Time",
                                      "columns":  [
                                                      {
                                                          "name":  "Date",
                                                          "dataType":  "dateTime",
-                                                         "summarizeBy":  "none",
-                                                         "type":  "calculatedTableColumn",
-                                                         "sourceColumn":  "[Date]",
                                                          "formatString":  "Short Date",
-                                                         "isKey":  true
+                                                         "isKey":  true,
+                                                         "isNameInferred":  false,
+                                                         "lineageTag":  "02e52815-c998-48d4-84fc-45a70be0f8dd",
+                                                         "sourceColumn":  "[Date]",
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn"
                                                      },
                                                      {
                                                          "name":  "Anio",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "type":  "calculatedTableColumn",
+                                                         "formatString":  "0",
+                                                         "isNameInferred":  false,
+                                                         "lineageTag":  "8ded9bbb-1cec-4253-a551-43cd5f978679",
                                                          "sourceColumn":  "[Anio]",
-                                                         "formatString":  "0"
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn"
                                                      },
                                                      {
                                                          "name":  "NumMes",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "type":  "calculatedTableColumn",
+                                                         "formatString":  "0",
+                                                         "isNameInferred":  false,
+                                                         "lineageTag":  "afe3fcf7-a795-42df-9f15-87744154a48b",
                                                          "sourceColumn":  "[NumMes]",
-                                                         "formatString":  "0"
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn"
                                                      },
                                                      {
                                                          "name":  "NombreMes",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "type":  "calculatedTableColumn",
+                                                         "isNameInferred":  false,
+                                                         "lineageTag":  "004f360d-246a-4ac0-9125-d955dbfaf48f",
+                                                         "sortByColumn":  "NumMes",
                                                          "sourceColumn":  "[NombreMes]",
-                                                         "sortByColumn":  "NumMes"
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn"
                                                      },
                                                      {
                                                          "name":  "MesCorto",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "type":  "calculatedTableColumn",
+                                                         "isNameInferred":  false,
+                                                         "lineageTag":  "0e289062-142b-41ff-b7f5-23378e7e4e2c",
+                                                         "sortByColumn":  "AnioMesOrden",
                                                          "sourceColumn":  "[MesCorto]",
-                                                         "sortByColumn":  "AnioMesOrden"
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn"
                                                      },
                                                      {
                                                          "name":  "AnioMesOrden",
                                                          "dataType":  "int64",
-                                                         "summarizeBy":  "none",
-                                                         "type":  "calculatedTableColumn",
+                                                         "formatString":  "0",
+                                                         "isNameInferred":  false,
+                                                         "lineageTag":  "401e4621-d8e4-444c-b7db-952719c10005",
                                                          "sourceColumn":  "[AnioMesOrden]",
-                                                         "formatString":  "0"
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn"
                                                      },
                                                      {
                                                          "name":  "Trimestre",
                                                          "dataType":  "string",
+                                                         "isNameInferred":  false,
+                                                         "lineageTag":  "df64c64e-9291-4048-8ff2-03c9b30ecf03",
+                                                         "sourceColumn":  "[Trimestre]",
                                                          "summarizeBy":  "none",
-                                                         "type":  "calculatedTableColumn",
-                                                         "sourceColumn":  "[Trimestre]"
+                                                         "type":  "calculatedTableColumn"
                                                      }
                                                  ],
+                                     "dataCategory":  "Time",
+                                     "lineageTag":  "10fb474b-4136-4e04-9156-c66546200b56",
                                      "partitions":  [
                                                         {
                                                             "name":  "dim_calendario",
                                                             "mode":  "import",
                                                             "source":  {
-                                                                           "type":  "calculated",
                                                                            "expression":  [
                                                                                               "VAR FechaMin = MIN(gold_fact_ventas[FechaFactura])",
                                                                                               "VAR FechaMax = MAX(gold_fact_ventas[FechaFactura])",
@@ -537,7 +636,8 @@
                                                                                               "    \"AnioMesOrden\", YEAR([Date]) * 100 + MONTH([Date]),",
                                                                                               "    \"Trimestre\", \"T\" \u0026 FORMAT([Date], \"Q\")",
                                                                                               ")"
-                                                                                          ]
+                                                                                          ],
+                                                                           "type":  "calculated"
                                                                        }
                                                         }
                                                     ]
@@ -548,129 +648,242 @@
                                                      {
                                                          "name":  "_Dummy",
                                                          "dataType":  "string",
-                                                         "summarizeBy":  "none",
-                                                         "type":  "calculatedTableColumn",
+                                                         "isHidden":  true,
+                                                         "isNameInferred":  false,
+                                                         "lineageTag":  "d9a2e8e3-d543-47ac-8a00-6c07c09db214",
                                                          "sourceColumn":  "[_Dummy]",
-                                                         "isHidden":  true
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn"
                                                      }
                                                  ],
+                                     "lineageTag":  "e932023c-890a-4218-8f6f-9b4777c61953",
                                      "measures":  [
                                                       {
                                                           "name":  "Registros Antes (Bronce)",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "CALCULATE(MAX(auditoria_calidad[Valor_Antes_Bronce]), auditoria_calidad[Metrica] = \"Total de registros\")",
                                                           "formatString":  "#,0",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "85e7bcb4-d1be-41b1-b500-980ac5d48030"
                                                       },
                                                       {
                                                           "name":  "Registros Despues (Silver)",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "CALCULATE(MAX(auditoria_calidad[Valor_Despues_Silver]), auditoria_calidad[Metrica] = \"Total de registros\")",
                                                           "formatString":  "#,0",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "ec4e3b32-4baf-4668-a9aa-73c660d6b932"
                                                       },
                                                       {
                                                           "name":  "% Registros Retenidos",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "DIVIDE([Registros Despues (Silver)], [Registros Antes (Bronce)], 0)",
                                                           "formatString":  "0.00%",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "923dfe23-2095-4fd5-a72b-196657e6c39b"
                                                       },
                                                       {
                                                           "name":  "Duplicados Removidos",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "CALCULATE(MAX(auditoria_calidad[Valor_Antes_Bronce]), auditoria_calidad[Metrica] = \"Duplicados exactos\")",
                                                           "formatString":  "#,0",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "97db07f3-d5b6-4667-b259-3f6534035589"
                                                       },
                                                       {
                                                           "name":  "% Completitud Global Antes",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "DIVIDE(CALCULATE(MAX(auditoria_calidad[Valor_Antes_Bronce]), auditoria_calidad[Metrica] = \"Completitud global promedio\"), 100, 0)",
                                                           "formatString":  "0.00%",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "d84582ee-cae9-4d82-a38b-85006083de35"
                                                       },
                                                       {
                                                           "name":  "% Completitud Global Despues",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "DIVIDE(CALCULATE(MAX(auditoria_calidad[Valor_Despues_Silver]), auditoria_calidad[Metrica] = \"Completitud global promedio\"), 100, 0)",
                                                           "formatString":  "0.00%",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "a8c1d81f-d146-40a1-8cd8-72b248a5b0dc"
                                                       },
                                                       {
                                                           "name":  "% Completitud CustomerID Antes",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "DIVIDE(CALCULATE(MAX(auditoria_calidad[Valor_Antes_Bronce]), auditoria_calidad[Metrica] = \"Completitud CustomerID\"), 100, 0)",
                                                           "formatString":  "0.00%",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "43fdc20f-6f2f-47d6-8bb8-3877e42fc6e1"
                                                       },
                                                       {
                                                           "name":  "% Completitud CustomerID Despues",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "DIVIDE(CALCULATE(MAX(auditoria_calidad[Valor_Despues_Silver]), auditoria_calidad[Metrica] = \"Completitud CustomerID\"), 100, 0)",
                                                           "formatString":  "0.00%",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "e329bd3a-e191-4931-93d2-72b28496a3ab"
                                                       },
                                                       {
                                                           "name":  "Color Barra Trazabilidad",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "SWITCH(SELECTEDVALUE(auditoria_distribucion[Categoria]), \"Silver Ventas (Limpio)\", \"#0D9488\", \"Duplicados Eliminados\", \"#B91C1C\", \"Silver Devoluciones\", \"#D97706\", \"Silver Cuarentena (Reglas de Integridad)\", \"#475569\", \"Silver Cuarentena (Outliers \u003e P99.9)\", \"#6366F1\", \"#0F2544\")",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "81303390-0369-4cc2-bca6-069dd09e2d69"
                                                       },
                                                       {
                                                           "name":  "Color Estado Validacion",
+                                                          "displayFolder":  "01_Auditoria_Calidad",
                                                           "expression":  "VAR Estado = SELECTEDVALUE(auditoria_calidad[Estado_Validacion]) RETURN SWITCH(TRUE(), CONTAINSSTRING(Estado, \"Validado\") || CONTAINSSTRING(Estado, \"Corregido\") || CONTAINSSTRING(Estado, \"Homologado\") || CONTAINSSTRING(Estado, \"Conciliado\"), \"#0D9488\", CONTAINSSTRING(Estado, \"Imputado\") || CONTAINSSTRING(Estado, \"Etiquetado\"), \"#2563EB\", \"#D97706\")",
-                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                          "lineageTag":  "3263e65a-bef9-48e0-be58-090abf7ba08e"
                                                       },
                                                       {
                                                           "name":  "Ventas Netas",
+                                                          "displayFolder":  "02_Comercial_RFM",
                                                           "expression":  "SUM(gold_fact_ventas[TotalVenta])",
                                                           "formatString":  "\"£\"#,0.00;-\"£\"#,0.00;\"£\"0.00",
-                                                          "displayFolder":  "02_Comercial_RFM"
+                                                          "lineageTag":  "7b79e9af-5fe3-40ce-b95a-c433abafd880"
                                                       },
                                                       {
                                                           "name":  "Unidades Vendidas",
+                                                          "displayFolder":  "02_Comercial_RFM",
                                                           "expression":  "SUM(gold_fact_ventas[Quantity])",
                                                           "formatString":  "#,0",
-                                                          "displayFolder":  "02_Comercial_RFM"
+                                                          "lineageTag":  "3124d69c-d0e9-4e77-aa4f-5c767011bb4a"
                                                       },
                                                       {
                                                           "name":  "Facturas Unicas",
+                                                          "displayFolder":  "02_Comercial_RFM",
                                                           "expression":  "DISTINCTCOUNT(gold_fact_ventas[Invoice])",
                                                           "formatString":  "#,0",
-                                                          "displayFolder":  "02_Comercial_RFM"
+                                                          "lineageTag":  "83973778-8752-4eda-9383-99c062c4f069"
                                                       },
                                                       {
                                                           "name":  "Ticket Promedio",
+                                                          "displayFolder":  "02_Comercial_RFM",
                                                           "expression":  "DIVIDE([Ventas Netas], [Facturas Unicas], 0)",
                                                           "formatString":  "\"£\"#,0.00;-\"£\"#,0.00;\"£\"0.00",
-                                                          "displayFolder":  "02_Comercial_RFM"
+                                                          "lineageTag":  "c841baaa-2980-4ec3-8b54-95339c871fb4"
                                                       },
                                                       {
                                                           "name":  "Clientes Activos (Registrados)",
+                                                          "displayFolder":  "02_Comercial_RFM",
                                                           "expression":  "CALCULATE(DISTINCTCOUNT(gold_fact_ventas[CustomerID]), gold_fact_ventas[TipoCliente] = \"Registrado\")",
                                                           "formatString":  "#,0",
-                                                          "displayFolder":  "02_Comercial_RFM"
+                                                          "lineageTag":  "3145f5b7-405f-4732-9c1a-0edef2797ac1"
                                                       },
                                                       {
                                                           "name":  "Ventas Clientes Invitados",
+                                                          "displayFolder":  "02_Comercial_RFM",
                                                           "expression":  "CALCULATE([Ventas Netas], gold_fact_ventas[TipoCliente] = \"Invitado\")",
+                                                          "formatString":  "\"£\"#,0.00;-\"£\"#,0.00;\"£\"0.00",
+                                                          "lineageTag":  "a2ca6e23-ce82-4911-92e1-aff98e620db1"
+                                                      },
+                                                      {
+                                                          "name":  "% Participacion Invitados (Ventas)",
+                                                          "displayFolder":  "02_Comercial_RFM",
+                                                          "expression":  "DIVIDE([Ventas Clientes Invitados], [Ventas Netas], 0)",
+                                                          "formatString":  "0.00%",
+                                                          "lineageTag":  "5753c3cb-10ac-4e62-af17-2f8189fa2947"
+                                                      },
+                                                      {
+                                                          "name":  "Lineas Outlier Moderado IQR",
+                                                          "displayFolder":  "02_Comercial_RFM",
+                                                          "expression":  "CALCULATE(COUNTROWS(gold_fact_ventas), gold_fact_ventas[EsOutlierModeradoIQR] = TRUE())",
+                                                          "formatString":  "#,0",
+                                                          "lineageTag":  "e820d142-52e8-4d8d-9422-fadf08c9267c"
+                                                      },
+                                                      {
+                                                          "name":  "% Outliers Moderados IQR",
+                                                          "displayFolder":  "02_Comercial_RFM",
+                                                          "expression":  "DIVIDE([Lineas Outlier Moderado IQR], COUNTROWS(gold_fact_ventas), 0)",
+                                                          "formatString":  "0.00%",
+                                                          "lineageTag":  "b4eeae20-2aa1-46cf-ae78-397c8f421107"
+                                                      },
+                                                      {
+                                                          "name":  "Color Segmento RFM",
+                                                          "displayFolder":  "02_Comercial_RFM",
+                                                          "expression":  "SWITCH(SELECTEDVALUE(gold_dim_clientes_rfm[SegmentoRFM]), \"Campeones\", \"#0D9488\", \"Leales\", \"#2563EB\", \"Potenciales\", \"#6366F1\", \"Invitado\", \"#D97706\", \"En Riesgo\", \"#EA580C\", \"Inactivos\", \"#94A3B8\", \"#0F2544\")",
+                                                          "lineageTag":  "e1d28113-31b8-410c-a513-73546327a5fe"
+                                                      },
+                                                      {
+                                                          "name":  "Ventas Netas Top 10 Paises",
+                                                          "expression":  "VAR R = RANKX(ALLSELECTED(gold_fact_ventas[Country]), [Ventas Netas], , DESC, Dense) RETURN IF(R \u003c= 10, [Ventas Netas], BLANK())",
                                                           "formatString":  "\"£\"#,0.00;-\"£\"#,0.00;\"£\"0.00",
                                                           "displayFolder":  "02_Comercial_RFM"
                                                       },
                                                       {
-                                                          "name":  "% Participacion Invitados (Ventas)",
-                                                          "expression":  "DIVIDE([Ventas Clientes Invitados], [Ventas Netas], 0)",
-                                                          "formatString":  "0.00%",
+                                                          "name":  "Ventas Netas Top 10 Productos",
+                                                          "expression":  "VAR R = RANKX(ALLSELECTED(gold_dim_productos[DescriptionPrincipal]), [Ventas Netas], , DESC, Dense) RETURN IF(R \u003c= 10, [Ventas Netas], BLANK())",
+                                                          "formatString":  "\"£\"#,0.00;-\"£\"#,0.00;\"£\"0.00",
                                                           "displayFolder":  "02_Comercial_RFM"
                                                       },
                                                       {
-                                                          "name":  "Lineas Outlier Moderado IQR",
-                                                          "expression":  "CALCULATE(COUNTROWS(gold_fact_ventas), gold_fact_ventas[EsOutlierModeradoIQR] = TRUE())",
+                                                          "name":  "Anomalias Gestionadas",
+                                                          "expression":  "CALCULATE(SUM(auditoria_distribucion[Registros]), auditoria_distribucion[Orden] \u003e 1)",
                                                           "formatString":  "#,0",
+                                                          "displayFolder":  "01_Auditoria_Calidad"
+                                                      },
+                                                      {
+                                                          "name":  "Ventas Netas Top 6 Paises",
+                                                          "expression":  "VAR R = RANKX(ALLSELECTED(gold_fact_ventas[Country]), [Ventas Netas], , DESC, Dense) RETURN IF(R \u003c= 6, [Ventas Netas], BLANK())",
+                                                          "formatString":  "\"£\"#,0;-\"£\"#,0;\"£\"0",
                                                           "displayFolder":  "02_Comercial_RFM"
                                                       },
                                                       {
-                                                          "name":  "% Outliers Moderados IQR",
-                                                          "expression":  "DIVIDE([Lineas Outlier Moderado IQR], COUNTROWS(gold_fact_ventas), 0)",
+                                                          "name":  "Ventas Netas Top 6 Productos",
+                                                          "expression":  "VAR R = RANKX(ALLSELECTED(gold_dim_productos[DescriptionPrincipal]), [Ventas Netas], , DESC, Dense) RETURN IF(R \u003c= 6, [Ventas Netas], BLANK())",
+                                                          "formatString":  "\"£\"#,0;-\"£\"#,0;\"£\"0",
+                                                          "displayFolder":  "02_Comercial_RFM"
+                                                      },
+                                                      {
+                                                          "name":  "% Ingreso Campeones",
+                                                          "expression":  "DIVIDE(CALCULATE([Ventas Netas], gold_dim_clientes_rfm[SegmentoRFM] = \"Campeones\"), [Ventas Netas], 0)",
                                                           "formatString":  "0.00%",
-                                                          "displayFolder":  "02_Comercial_RFM"
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
                                                       },
                                                       {
-                                                          "name":  "Color Segmento RFM",
-                                                          "expression":  "SWITCH(SELECTEDVALUE(gold_dim_clientes_rfm[SegmentoRFM]), \"Campeones\", \"#0D9488\", \"Leales\", \"#2563EB\", \"Potenciales\", \"#6366F1\", \"Invitado\", \"#D97706\", \"En Riesgo\", \"#EA580C\", \"Inactivos\", \"#94A3B8\", \"#0F2544\")",
-                                                          "displayFolder":  "02_Comercial_RFM"
+                                                          "name":  "% Ingreso Outliers IQR",
+                                                          "expression":  "DIVIDE(CALCULATE([Ventas Netas], gold_fact_ventas[EsOutlierModeradoIQR] = TRUE()), [Ventas Netas], 0)",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "Recencia Promedio Registrados",
+                                                          "expression":  "CALCULATE(AVERAGE(gold_dim_clientes_rfm[RecenciaDias]), gold_dim_clientes_rfm[TipoCliente] = \"Registrado\")",
+                                                          "formatString":  "0.0 \"días\"",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "Frecuencia Promedio Registrados",
+                                                          "expression":  "CALCULATE(AVERAGE(gold_dim_clientes_rfm[Frecuencia]), gold_dim_clientes_rfm[TipoCliente] = \"Registrado\")",
+                                                          "formatString":  "0.0 \"ped.\"",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "Score RFM Promedio",
+                                                          "expression":  "CALCULATE(AVERAGE(gold_dim_clientes_rfm[ScoreRFM_Compuesto]), gold_dim_clientes_rfm[TipoCliente] = \"Registrado\")",
+                                                          "formatString":  "0.000",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "Clientes en Segmento",
+                                                          "expression":  "DISTINCTCOUNT(gold_dim_clientes_rfm[CustomerID])",
+                                                          "formatString":  "#,0",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "% Participacion Ingreso",
+                                                          "expression":  "DIVIDE([Ventas Netas], CALCULATE([Ventas Netas], ALLSELECTED(gold_dim_clientes_rfm[SegmentoRFM])), 0)",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "Recencia Norm Registrados",
+                                                          "expression":  "CALCULATE(AVERAGE(gold_dim_clientes_rfm[Recencia_Norm]), gold_dim_clientes_rfm[TipoCliente] = \"Registrado\")",
+                                                          "formatString":  "0.00",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "Monetario Norm Registrados",
+                                                          "expression":  "CALCULATE(AVERAGE(gold_dim_clientes_rfm[Monetario_Norm]), gold_dim_clientes_rfm[TipoCliente] = \"Registrado\")",
+                                                          "formatString":  "0.00",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
+                                                      },
+                                                      {
+                                                          "name":  "Frecuencia Norm Registrados",
+                                                          "expression":  "CALCULATE(AVERAGE(gold_dim_clientes_rfm[Frecuencia_Norm]), gold_dim_clientes_rfm[TipoCliente] = \"Registrado\")",
+                                                          "formatString":  "0.00",
+                                                          "displayFolder":  "03_Alto_Nivel_ML"
                                                       }
                                                   ],
                                      "partitions":  [
@@ -678,35 +891,12 @@
                                                             "name":  "_Medidas",
                                                             "mode":  "import",
                                                             "source":  {
-                                                                           "type":  "calculated",
-                                                                           "expression":  "DATATABLE(\"_Dummy\", STRING, {{\"Medidas\"}})"
+                                                                           "expression":  "DATATABLE(\"_Dummy\", STRING, {{\"Medidas\"}})",
+                                                                           "type":  "calculated"
                                                                        }
                                                         }
                                                     ]
                                  }
-                             ],
-                  "relationships":  [
-                                        {
-                                            "name":  "rel_productos_ventas",
-                                            "fromTable":  "gold_fact_ventas",
-                                            "fromColumn":  "StockCode",
-                                            "toTable":  "gold_dim_productos",
-                                            "toColumn":  "StockCode"
-                                        },
-                                        {
-                                            "name":  "rel_clientes_ventas",
-                                            "fromTable":  "gold_fact_ventas",
-                                            "fromColumn":  "CustomerID",
-                                            "toTable":  "gold_dim_clientes_rfm",
-                                            "toColumn":  "CustomerID"
-                                        },
-                                        {
-                                            "name":  "rel_calendario_ventas",
-                                            "fromTable":  "gold_fact_ventas",
-                                            "fromColumn":  "FechaFactura",
-                                            "toTable":  "dim_calendario",
-                                            "toColumn":  "Date"
-                                        }
-                                    ]
+                             ]
               }
 }

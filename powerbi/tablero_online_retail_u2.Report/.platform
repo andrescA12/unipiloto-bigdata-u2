@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "tablero_online_retail_u2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f0686c96-931e-464b-82de-567325699b18"
+  }
+}

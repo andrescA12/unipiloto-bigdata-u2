@@ -44,10 +44,11 @@ $RECYCLE.BIN/
 *.bak
 *.log
 
-# Configuración local de IDEs, editores y agente
+# Configuración local de IDEs, editores, Power BI local y agente
 .vscode/
 .idea/
 *.swp
 *.swo
 *.code-workspace
+**/.pbi/
 GEMINI.md

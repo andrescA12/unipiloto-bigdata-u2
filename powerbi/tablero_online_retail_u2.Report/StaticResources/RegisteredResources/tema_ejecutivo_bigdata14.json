@@ -1,12 +1,12 @@
 {
   "name": "UniPiloto_BigData14_Ejecutivo",
   "dataColors": [
-    "#0F2544",
     "#0D9488",
     "#2563EB",
+    "#7C3AED",
     "#D97706",
     "#B91C1C",
-    "#6366F1",
+    "#0F2544",
     "#475569",
     "#10B981"
   ],
@@ -189,7 +189,7 @@
             "gridHorizontal": true,
             "gridHorizontalColor": { "solid": { "color": "#E2E8F0" } },
             "gridHorizontalWeight": 1,
-            "rowPadding": 5,
+            "rowPadding": 2,
             "outlineColor": { "solid": { "color": "#CBD5E1" } }
           }
         ],
@@ -198,7 +198,7 @@
             "fontColor": { "solid": { "color": "#FFFFFF" } },
             "backColor": { "solid": { "color": "#0F2544" } },
             "fontFamily": "Segoe UI Semibold",
-            "fontSize": 9.5
+            "fontSize": 8.8
           }
         ],
         "values": [
@@ -208,7 +208,7 @@
             "fontColorSecondary": { "solid": { "color": "#0F172A" } },
             "backColorSecondary": { "solid": { "color": "#F8FAFC" } },
             "fontFamily": "Segoe UI",
-            "fontSize": 9
+            "fontSize": 8.2
           }
         ],
         "total": [
