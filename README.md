@@ -63,11 +63,15 @@ unipiloto-bigdata-u2/
 ├── notebooks/
 │   └── 01_limpieza_online_retail_u2.ipynb      # Pipeline PySpark Medallón (Celdas 1 a 6)
 ├── docs/
-│   ├── guia_powerbi_dax.md                     # Modelo estrella, medidas DAX y diseño de 2 páginas
-│   ├── informe_tecnico_u2.md                   # Informe técnico con métricas reales (3–5 págs., APA 7.ª ed.)
-│   ├── capturas/                               # Evidencias Antes/Después (Databricks y Power BI)
-│   └── referencias/                            # Rúbrica y guía oficial de la Unidad 2
-├── powerbi/                                    # Archivo final del tablero (.pbix)
+│   ├── Informe_Tecnico_U2_Equipo_BigData_14.pdf    # Entregable principal (APA 7.ª ed. + Anexos)
+│   ├── Informe_Tecnico_U2_Equipo_BigData_14.docx   # Versión editable en Microsoft Word
+│   ├── guia_powerbi_dax.md                         # Modelo estrella, medidas DAX y diseño del tablero
+│   ├── informe_tecnico_u2.md                       # Fuente Markdown del informe técnico
+│   ├── capturas/                                   # Evidencias Antes/Después (Databricks y Power BI)
+│   └── referencias/                                # Rúbrica y guía oficial de la Unidad 2
+├── powerbi/
+│   ├── tablero_online_retail_u2.pbix               # Tablero interactivo autocontenido (4 vistas)
+│   └── tablero_online_retail_u2.pbip               # Proyecto PBIR versionado en Git
 └── data/                                       # Ignorado por Git (solo .gitkeep versionados)
     ├── raw/                                    # Copia local de online_retail_II.xlsx o .csv
     └── exports/                                # 5 archivos CSV descargados desde Databricks
@@ -118,7 +122,9 @@ cd unipiloto-bigdata-u2
 
 ---
 
-## 4. Documentación del Proyecto
-- **Pipeline PySpark:** [notebooks/01_limpieza_online_retail_u2.ipynb](notebooks/01_limpieza_online_retail_u2.ipynb)
+## 4. Entregables y Documentación del Proyecto
+- **Informe Técnico Final (PDF):** [docs/Informe_Tecnico_U2_Equipo_BigData_14.pdf](docs/Informe_Tecnico_U2_Equipo_BigData_14.pdf)
+- **Informe Técnico Editable (Word):** [docs/Informe_Tecnico_U2_Equipo_BigData_14.docx](docs/Informe_Tecnico_U2_Equipo_BigData_14.docx)
+- **Pipeline PySpark (Databricks Serverless):** [notebooks/01_limpieza_online_retail_u2.ipynb](notebooks/01_limpieza_online_retail_u2.ipynb)
+- **Tablero Interactivo Power BI (.pbix):** [powerbi/tablero_online_retail_u2.pbix](powerbi/tablero_online_retail_u2.pbix)
 - **Guía de Power BI y DAX:** [docs/guia_powerbi_dax.md](docs/guia_powerbi_dax.md)
-- **Plantilla de Informe Técnico (APA 7.ª ed.):** [docs/informe_tecnico_u2.md](docs/informe_tecnico_u2.md)
